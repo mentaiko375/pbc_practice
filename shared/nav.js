@@ -4,4 +4,5 @@
 export const nav = [
   { href: '/', label: '一覧' },
   { href: '/items/new', label: '追加' },
+  { href: '/', label: 'kosaka' },
 ];
